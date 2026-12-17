@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img">
+<title>家計簿の上で円のコインを抱いて眠るゆるねこ</title>
+<g fill="none" stroke="#174E45" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="300" cy="370" rx="246" ry="21" fill="#265644" opacity=".12" stroke="none"/>
+<g transform="translate(71 168) scale(0.95)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<g transform="translate(510 82) scale(1.2)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<g transform="translate(117 84) scale(0.5)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FF976E" stroke="none"/>
+</g>
+<circle cx="568" cy="195" r="6" fill="#FF976E" stroke="none"/>
+<g transform="translate(477 281) rotate(42) scale(1.2)">
+<path d="M0 0C-31-14-28-57 3-80C25-50 32-15 0 0Z" fill="#86D4B2" /><path d="M0 10V-44M0-20L-8-30" fill="none" stroke-width="4"/>
+</g>
+<g transform="translate(465 266) rotate(5) scale(0.92)">
+<path d="M0 0C-31-14-28-57 3-80C25-50 32-15 0 0Z" fill="#86D4B2" /><path d="M0 10V-44M0-20L-8-30" fill="none" stroke-width="4"/>
+</g>
+<g transform="rotate(-5 303 311)">
+<rect x="94" y="277" width="408" height="98" rx="27" fill="#117968" /><rect x="103" y="291" width="383" height="66" rx="21" fill="#FFFCED" /><path d="M136 315H473M139 333H477" fill="none" stroke="#D8DABE" stroke-width="4"/><path d="M192 291H236V379L213 362L192 379Z" fill="#FF976E" /><rect x="94" y="266" width="402" height="28" rx="13" fill="#86D4B2" />
+</g>
+<path d="M177 245C129 139 260 68 365 88C494 112 497 276 407 277L237 291Q177 297 177 245Z" fill="#FFF7DD" />
+<path d="M405 151C502 279 316 225 269 243C230 257 249 303 288 298C420 286 536 280 470 141Q427 83 351 85Q385 103 405 151Z" fill="#FFF7DD" />
+<path d="M362 93Q414 104 439 139" fill="none" stroke="#F1E3BD" stroke-width="10"/>
+<g transform="translate(199 213) rotate(-11) scale(1.08)">
+<path d="M-90-18L-90-73Q-89-97-70-85L-34-58Q0-66 34-58L70-85Q89-97 90-73L90-18C120 102-120 102-90-18Z" fill="#FFF7DD" /><path d="M-77-42V-69L-54-50ZM77-42V-69L54-50Z" fill="#FFAD85" stroke="none"/><path d="M-57-2Q-46 15-33-2M33-2Q46 15 57-2" fill="none" stroke-width="8"/><path d="M-8 6Q0 3 8 6L0 13Z" fill="#174E45" stroke-width="3"/><path d="M0 12Q-6 25-17 17M0 12Q6 25 17 17" fill="none" stroke-width="4"/><path d="M-70 18h18M52 18h18" fill="none" stroke="#FFB091" stroke-width="11"/><path d="M-85 3L-107-2M-85 16L-106 22M85 3L107-2M85 16L106 22" fill="none" stroke-width="4"/>
+</g>
+<g transform="translate(328 240) scale(1.26)">
+<circle cx="0" cy="0" r="50" fill="#FFC452" /><circle cx="0" cy="0" r="39" fill="none" stroke="#EE972F" stroke-width="4"/><path d="M-39-6A40 40 0 0 1-11-38" fill="none" stroke="#FFF0AA" stroke-width="5"/><path d="M-16-20L0 1 16-20M0 1V22M-14 2H14M-14 13H14" fill="none" stroke="#774321" stroke-width="8"/>
+</g>
+<g transform="translate(251 270) rotate(-14)">
+<path d="M-23 3C-25-30 21-31 23-4Q26 15 0 15Q-24 16-23 3Z" fill="#FFF7DD" /><path d="M-9 13V5M2 14V6" fill="none" stroke-width="3"/>
+</g>
+<g transform="translate(393 248) rotate(-15)">
+<path d="M-23 3C-25-30 21-31 23-4Q26 15 0 15Q-24 16-23 3Z" fill="#FFF7DD" /><path d="M-9 13V5M2 14V6" fill="none" stroke-width="3"/>
+</g>
+<g transform="translate(210 70) rotate(-12)">
+<path d="M0 0h21L0 23h22M36-24H64L36 5H65" fill="none" stroke="#178470" stroke-width="7"/>
+</g>
+<g transform="translate(305 155) scale(0.9)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFA93C" stroke="none"/>
+</g>
+<g transform="translate(541 313) scale(0.7)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<circle cx="82" cy="240" r="6" fill="#86D4B2" stroke="none"/>
+</g></svg>

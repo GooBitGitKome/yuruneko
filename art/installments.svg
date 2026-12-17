@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img">
+<title>パソコンと洗濯機の支払いをカレンダーに並べるゆるねこ</title>
+<g fill="none" stroke="#174E45" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="300" cy="370" rx="246" ry="21" fill="#265644" opacity=".12" stroke="none"/>
+<g transform="translate(55 168) scale(1.3)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<g transform="translate(527 55) scale(0.85)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<circle cx="130" cy="60" r="6" fill="#FF976E" stroke="none"/>
+<g transform="translate(389 98)">
+<rect x="0" y="0" width="163" height="252" rx="18" fill="#FFFEED" /><rect x="0" y="0" width="163" height="53" rx="15" fill="#A9E6CF" /><circle cx="83" cy="146" r="63" fill="#CFEBE3" /><circle cx="83" cy="146" r="48" fill="#8BC7DB" /><path d="M45 153Q58 112 90 136Q123 150 120 164Q93 196 65 174Z" fill="#D9F8EC" stroke-width="4"/><circle cx="77" cy="121" r="5" fill="#FFF7DD" stroke="none"/><circle cx="98" cy="137" r="6" fill="#FFF7DD" stroke="none"/><rect x="18" y="19" width="51" height="15" rx="6" fill="#FFF7DD" stroke-width="4"/><circle cx="130" cy="26" r="12" fill="#FFF7DD" stroke-width="5"/><path d="M33 225H130" fill="none" stroke="#B0D3BF"/>
+</g>
+<path d="M135 340Q101 150 283 176Q402 201 392 359Z" fill="#FFF7DD" />
+<g transform="translate(235 150) rotate(-8) scale(1.02)">
+<path d="M-90-18L-90-73Q-89-97-70-85L-34-58Q0-66 34-58L70-85Q89-97 90-73L90-18C120 102-120 102-90-18Z" fill="#FFF7DD" /><path d="M-77-42V-69L-54-50ZM77-42V-69L54-50Z" fill="#FFAD85" stroke="none"/><path d="M-57-2Q-46 15-33-2M33-2Q46 15 57-2" fill="none" stroke-width="8"/><path d="M-8 6Q0 3 8 6L0 13Z" fill="#174E45" stroke-width="3"/><path d="M0 12Q-6 25-17 17M0 12Q6 25 17 17" fill="none" stroke-width="4"/><path d="M-70 18h18M52 18h18" fill="none" stroke="#FFB091" stroke-width="11"/><path d="M-85 3L-107-2M-85 16L-106 22M85 3L107-2M85 16L106 22" fill="none" stroke-width="4"/>
+</g>
+<g transform="translate(344 84)">
+<path d="M-15-11L-25-19M-1-19L-4-32M11-16L18-28" fill="none" stroke="#174E45"/>
+</g>
+<g transform="translate(52 232)">
+<path d="M24 118L6 14Q5 0 19 0H219Q232 0 235 14L253 118Z" fill="#138472" /><path d="M0 118H295Q295 141 274 141H26Q5 141 0 118Z" fill="#8CD6BD" /><path d="M98 118H178" fill="none" stroke="#FEF8DE" stroke-width="7"/><g transform="translate(131 63) scale(.36)">
+<path d="M-90-18L-90-73Q-89-97-70-85L-34-58Q0-66 34-58L70-85Q89-97 90-73L90-18C120 102-120 102-90-18Z" fill="#CEF2CC" stroke="none"/>
+</g>
+</g>
+<g transform="translate(243 241) rotate(-11)">
+<path d="M-23 3C-25-30 21-31 23-4Q26 15 0 15Q-24 16-23 3Z" fill="#FFF7DD" /><path d="M-9 13V5M2 14V6" fill="none" stroke-width="3"/>
+</g>
+<g transform="translate(370 302) rotate(7)">
+<rect x="-70" y="-59" width="143" height="121" rx="19" fill="#FFFDEC" /><path d="M-70-23V-39Q-70-59-50-59H54Q73-59 73-39V-23Z" fill="#FF976E" /><path d="M-43-72V-46M42-72V-46" fill="none" stroke-width="10"/><circle cx="-35" cy="3" r="7" fill="#86D4B2" stroke="none"/><circle cx="-35" cy="32" r="7" fill="#86D4B2" stroke="none"/><circle cx="0" cy="3" r="7" fill="#86D4B2" stroke="none"/><circle cx="0" cy="32" r="7" fill="#86D4B2" stroke="none"/><circle cx="35" cy="3" r="7" fill="#86D4B2" stroke="none"/><circle cx="35" cy="32" r="7" fill="#86D4B2" stroke="none"/>
+</g>
+<g transform="translate(474 332) scale(0.86)">
+<circle cx="0" cy="0" r="50" fill="#FFC452" /><circle cx="0" cy="0" r="39" fill="none" stroke="#EE972F" stroke-width="4"/><path d="M-39-6A40 40 0 0 1-11-38" fill="none" stroke="#FFF0AA" stroke-width="5"/><path d="M-16-20L0 1 16-20M0 1V22M-14 2H14M-14 13H14" fill="none" stroke="#774321" stroke-width="8"/>
+</g>
+<g transform="translate(331 323) scale(0.6)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FF976E" stroke="none"/>
+</g>
+</g></svg>

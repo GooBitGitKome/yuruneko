@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img">
+<title>ゆるねこと葉っぱのしるし、テイクアウトのコーヒー</title>
+<g fill="none" stroke="#174E45" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="300" cy="370" rx="246" ry="21" fill="#265644" opacity=".12" stroke="none"/>
+<g transform="translate(98 168) scale(1.3)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<g transform="translate(531 293) scale(1)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FFC452" stroke="none"/>
+</g>
+<g transform="translate(367 53) scale(0.9)">
+<path d="M0-23Q2-3 19 0Q2 2 0 23Q-3 2-19 0Q-2-3 0-23Z" fill="#FF976E" stroke="none"/>
+</g>
+<path d="M142 343Q81 312 86 259Q92 227 113 243Q127 253 127 277Q127 306 195 301L187 346Z" fill="#FFF7DD" />
+<path d="M152 345Q137 242 206 203L299 201Q375 239 355 341Q286 373 152 345Z" fill="#FFF7DD" />
+<g transform="translate(249 172) rotate(-6) scale(1.14)">
+<path d="M-90-18L-90-73Q-89-97-70-85L-34-58Q0-66 34-58L70-85Q89-97 90-73L90-18C120 102-120 102-90-18Z" fill="#FFF7DD" /><path d="M-77-42V-69L-54-50ZM77-42V-69L54-50Z" fill="#FFAD85" stroke="none"/><path d="M-57-2Q-46 15-33-2M33-2Q46 15 57-2" fill="none" stroke-width="8"/><path d="M-8 6Q0 3 8 6L0 13Z" fill="#174E45" stroke-width="3"/><path d="M0 12Q-6 25-17 17M0 12Q6 25 17 17" fill="none" stroke-width="4"/><path d="M-70 18h18M52 18h18" fill="none" stroke="#FFB091" stroke-width="11"/><path d="M-85 3L-107-2M-85 16L-106 22M85 3L107-2M85 16L106 22" fill="none" stroke-width="4"/>
+</g>
+<g transform="translate(433 295) rotate(8)">
+<path d="M-54-60H54L41 63Q39 73 28 73H-28Q-39 73-41 63Z" fill="#FFFDEC" /><path d="M-50-21H50L44 39H-44Z" fill="#FF976E" /><rect x="-62" y="-72" width="124" height="22" rx="8" fill="#FFF7DD" /><rect x="-51" y="-90" width="102" height="18" rx="7" fill="#86D4B2" /><path d="M-7 19C-44 1 13-26 15-1Q21 16-7 19Z" fill="#A15C36" stroke-width="4"/><path d="M-9 15Q-4 6 4 3L10-7" fill="none" stroke="#FFD8AF" stroke-width="3"/>
+</g>
+<g transform="translate(444 239) rotate(8)">
+<path d="M-7-55Q-28-79-6-102M12-62Q-3-80 13-97" fill="none" stroke="#FA9868"/>
+</g>
+<path d="M339 300L276 259L198 304L157 368H316Z" fill="#D3EDC7" />
+<rect x="161" y="260" width="183" height="111" rx="24" fill="#F8FCED" />
+<path d="M174 260H334Q344 260 344 277H161Q161 260 174 260Z" fill="#42AB75" stroke-width="4"/>
+<g transform="translate(248 343) rotate(40) scale(.75)">
+<path d="M0 0C-31-14-28-57 3-80C25-50 32-15 0 0Z" fill="#4FB679" /><path d="M0 10V-44M0-20L-8-30" fill="none" stroke-width="5"/>
+</g>
+<g transform="translate(179 281) rotate(16)">
+<path d="M-23 3C-25-30 21-31 23-4Q26 15 0 15Q-24 16-23 3Z" fill="#FFF7DD" /><path d="M-9 13V5M2 14V6" fill="none" stroke-width="3"/>
+</g>
+<g transform="translate(329 277) rotate(-11)">
+<path d="M-23 3C-25-30 21-31 23-4Q26 15 0 15Q-24 16-23 3Z" fill="#FFF7DD" /><path d="M-9 13V5M2 14V6" fill="none" stroke-width="3"/>
+</g>
+<g transform="translate(118 332) scale(0.8)">
+<circle cx="0" cy="0" r="50" fill="#FFC452" /><circle cx="0" cy="0" r="39" fill="none" stroke="#EE972F" stroke-width="4"/><path d="M-39-6A40 40 0 0 1-11-38" fill="none" stroke="#FFF0AA" stroke-width="5"/><path d="M-16-20L0 1 16-20M0 1V22M-14 2H14M-14 13H14" fill="none" stroke="#774321" stroke-width="8"/>
+</g>
+<g transform="translate(445 104) rotate(15)">
+<rect x="-48" y="-41" width="96" height="80" rx="25" fill="#86D4B2" /><path d="M-19 0L-4 14L23-16" fill="none" stroke-width="10"/>
+</g>
+<g transform="translate(503 74)">
+<path d="M-15-11L-25-19M-1-19L-4-32M11-16L18-28" fill="none" stroke="#174E45"/>
+</g>
+<circle cx="63" cy="312" r="6" fill="#86D4B2" stroke="none"/>
+</g></svg>
